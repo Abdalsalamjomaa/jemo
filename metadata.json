@@ -1,0 +1,6 @@
+{
+  "name": "Discord AI Server Architect",
+  "description": "بوت ديسكورد متكامل ولوحة تحكم مرئية لبناء وتصميم سيرفرات ديسكورد بالذكاء الاصطناعي باستخدام Google Gemini Structured Outputs مع قائمة انتظار بالأولويات وحماية Rate-Limit ونسخ احتياطية فورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
